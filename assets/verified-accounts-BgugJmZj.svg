@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 1008">
+<defs>
+<linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0A1026"/><stop offset="1" stop-color="#121A3A"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F2F5FF" stop-opacity="0.12"/><stop offset="1" stop-color="#F2F5FF" stop-opacity="0.04"/>
+</linearGradient>
+<linearGradient id="rib" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#B2D1F5"/><stop offset="1" stop-color="#FECB74"/>
+</linearGradient>
+</defs>
+<rect width="1408" height="1008" fill="url(#bgs)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="704" y="110" font-size="40" font-weight="800" letter-spacing="5" fill="#FECB74" text-anchor="middle">INSTANT IDENTITY KYC</text>
+<path d="M120 210 L1288 210" stroke="url(#rib)" stroke-width="8" stroke-linecap="round"/>
+<g>
+<rect x="90" y="280" width="380" height="560" rx="26" fill="url(#card)" stroke="#B2D1F5" stroke-opacity="0.5" stroke-width="2.5"/>
+<g transform="translate(280 400) scale(0.9)"><g id="watch" fill="none" stroke="#6FA2DB" stroke-width="6" stroke-linecap="round">
+<path d="M-10 -52 L -10 -62 L 10 -62 L 10 -52"/>
+<path d="M-4 -62 L -4 -68 L 4 -68 L 4 -62"/>
+<circle cx="0" cy="0" r="48"/>
+<path d="M0 -48 L 0 -40"/><path d="M0 40 L 0 48"/>
+<path d="M-48 0 L -40 0"/><path d="M40 0 L 48 0"/>
+<path d="M-34 -34 L -28 -28"/><path d="M28 28 L 34 34"/>
+<path d="M34 -34 L 28 -28"/><path d="M-28 28 L -34 34"/>
+<path d="M0 0 L 0 -30"/><path d="M0 0 L 22 12"/>
+<circle cx="0" cy="0" r="6" fill="#6FA2DB" stroke="none"/>
+</g></g>
+<text x="280" y="500" font-size="27" fill="#C3CDF5" text-anchor="middle">Checked in minutes</text>
+<text x="280" y="545" font-size="27" fill="#C3CDF5" text-anchor="middle">Top limits unlocked</text>
+<circle cx="280" cy="660" r="52" fill="#FECB74"/><text x="280" y="680" font-size="52" font-weight="800" fill="#0A1026" text-anchor="middle">✓</text>
+<text x="280" y="780" font-size="26" font-weight="800" fill="#F2F5FF" text-anchor="middle">CHECKED · VERIFIED</text>
+</g>
+<g>
+<rect x="514" y="280" width="380" height="560" rx="26" fill="url(#card)" stroke="#FECB74" stroke-opacity="0.65" stroke-width="2.5"/>
+<g transform="translate(704 400) scale(0.9)"><g id="idcard" fill="none" stroke="#6FA2DB" stroke-width="5" stroke-linecap="round">
+<rect x="-52" y="-34" width="104" height="68" rx="10"/>
+<circle cx="-28" cy="-10" r="12"/>
+<path d="M-44 20 A 18 14 0 0 1 -12 20"/>
+<path d="M2 -16 L 38 -16"/><path d="M2 -4 L 38 -4"/><path d="M2 8 L 26 8"/>
+<rect x="30" y="14" width="16" height="12" rx="2"/>
+</g></g>
+<text x="704" y="500" font-size="27" fill="#C3CDF5" text-anchor="middle">Recovery sealed</text>
+<text x="704" y="545" font-size="27" fill="#C3CDF5" text-anchor="middle">Elevated limits live</text>
+<circle cx="704" cy="660" r="52" fill="#FECB74"/><text x="704" y="680" font-size="52" font-weight="800" fill="#0A1026" text-anchor="middle">✓</text>
+<text x="704" y="780" font-size="26" font-weight="800" fill="#F2F5FF" text-anchor="middle">CHECKED · VERIFIED</text>
+</g>
+<g>
+<rect x="938" y="280" width="380" height="560" rx="26" fill="url(#card)" stroke="#B2D1F5" stroke-opacity="0.5" stroke-width="2.5"/>
+<g transform="translate(1128 400) scale(0.9)"><g id="watch" fill="none" stroke="#6FA2DB" stroke-width="6" stroke-linecap="round">
+<path d="M-10 -52 L -10 -62 L 10 -62 L 10 -52"/>
+<path d="M-4 -62 L -4 -68 L 4 -68 L 4 -62"/>
+<circle cx="0" cy="0" r="48"/>
+<path d="M0 -48 L 0 -40"/><path d="M0 40 L 0 48"/>
+<path d="M-48 0 L -40 0"/><path d="M40 0 L 48 0"/>
+<path d="M-34 -34 L -28 -28"/><path d="M28 28 L 34 34"/>
+<path d="M34 -34 L 28 -28"/><path d="M-28 28 L -34 34"/>
+<path d="M0 0 L 0 -30"/><path d="M0 0 L 22 12"/>
+<circle cx="0" cy="0" r="6" fill="#6FA2DB" stroke="none"/>
+</g></g>
+<text x="1128" y="500" font-size="27" fill="#C3CDF5" text-anchor="middle">Identity coherent</text>
+<text x="1128" y="545" font-size="27" fill="#C3CDF5" text-anchor="middle">Limits rising steadily</text>
+<circle cx="1128" cy="660" r="52" fill="#FECB74"/><text x="1128" y="680" font-size="52" font-weight="800" fill="#0A1026" text-anchor="middle">✓</text>
+<text x="1128" y="780" font-size="26" font-weight="800" fill="#F2F5FF" text-anchor="middle">CHECKED · VERIFIED</text>
+</g>
+</g>
+</svg>
